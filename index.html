@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="OUD — polski turniej League of Legends. Zgłoś drużynę, sprawdź harmonogram, bracket i wyniki.">
+  <meta property="og:title" content="Turniej League of Legends OUD">
+  <meta property="og:description" content="Pięciu graczy. Jedna drabinka. Zagraj o tytuł OUD.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.svg">
+  <title>OUD — Turniej League of Legends</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header" id="top">
+    <nav class="nav wrap" aria-label="Główna nawigacja">
+      <a class="brand" href="#top" aria-label="OUD — strona główna"><span>O</span>UD <small>LEAGUE</small></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><span class="sr-only">Otwórz menu</span></button>
+      <div class="nav-links" id="menu">
+        <a href="#o-turnieju">O turnieju</a><a href="#format">Format</a><a href="#harmonogram">Harmonogram</a><a href="#druzyny">Drużyny</a><a href="#aktualnosci">Aktualności</a><a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#zgloszenie">Zgłoś drużynę</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid"></div><div class="hero-glow"></div>
+      <div class="wrap hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> Zapisy trwają do 8 sierpnia</div>
+        <h1>TURNIEJ LEAGUE OF LEGENDS <em>OUD</em></h1>
+        <p class="hero-lead">Pięciu graczy. Jedna drabinka. Zagrajcie o tytuł.</p>
+        <div class="hero-meta"><span><b>16–30 sierpnia 2026</b> Termin</span><span><b>Online · EUW</b> Miejsce</span><span><b id="hero-slots">5 z 16</b> Zajętych miejsc</span></div>
+        <div class="actions"><a class="btn" href="#zgloszenie">Zgłoś drużynę <span>→</span></a><a class="btn btn-ghost" href="#druzyny">Zobacz drużyny</a></div>
+        <div class="countdown" aria-label="Czas do rozpoczęcia turnieju"><div><b id="days">00</b><span>Dni</span></div><i>:</i><div><b id="hours">00</b><span>Godz.</span></div><i>:</i><div><b id="minutes">00</b><span>Min.</span></div><i>:</i><div><b id="seconds">00</b><span>Sek.</span></div></div>
+      </div>
+      <div class="match-card glass"><span class="kicker">NADCHODZĄCY MECZ · GRUPA A</span><div class="match-teams"><span><i class="team-logo cyan">NV</i>Nova Vulpes</span><b>19:00<small>16 SIE</small></b><span>Vistula Five<i class="team-logo violet">VF</i></span></div><a href="#stream" class="text-link">Transmisja rozpocznie się w dniu meczu →</a></div>
+    </section>
+
+    <section class="section wrap" id="o-turnieju">
+      <div class="section-head"><div><span class="kicker">01 / O TURNIEJU</span><h2>Rywalizacja bez zbędnych zasad</h2></div><p>OUD to otwarty turniej dla amatorskich drużyn, które chcą sprawdzić się w uporządkowanych rozgrywkach z oprawą transmisyjną.</p></div>
+      <div class="facts-grid"><article><span>01</span><h3>16 drużyn</h3><p>5 zawodników podstawowych oraz opcjonalny rezerwowy.</p></article><article><span>02</span><h3>Online · EUW</h3><p>Wszystkie mecze rozgrywane zdalnie na serwerze Europe West.</p></article><article><span>03</span><h3>Grupy + playoffy</h3><p>BO1 w grupach, następnie BO3 w systemie single elimination.</p></article><article><span>04</span><h3>Otwarty poziom</h3><p>Bez limitu rang. Liczy się współpraca i dobry draft.</p></article></div>
+      <p class="editable-note">Dane oznaczone symbolem <b>◇</b> są przykładowe i można je łatwo zmienić w pliku <code>app.js</code>.</p>
+    </section>
+
+    <section class="section dark-band" id="format"><div class="wrap">
+      <div class="section-head"><div><span class="kicker">02 / FORMAT</span><h2>Droga do finału</h2></div><span class="stage-pill"><i></i> Aktualny etap: zapisy</span></div>
+      <div class="format-layout"><div class="steps"><article class="active"><b>01</b><div><span>DO 8 SIERPNIA</span><h3>Zapisy i weryfikacja</h3><p>Kapitan przesyła pełny skład. Organizator weryfikuje dane i potwierdza udział.</p></div></article><article><b>02</b><div><span>16–17 SIERPNIA</span><h3>Etap grupowy · BO1</h3><p>4 grupy po 4 drużyny. Dwie najlepsze ekipy z każdej grupy awansują.</p></div></article><article><b>03</b><div><span>22–29 SIERPNIA</span><h3>Playoffy · BO3</h3><p>Single elimination. Finał rozgrywany w formacie BO5.</p></div></article></div>
+      <aside class="rules-card"><span class="kicker">ZASADY MECZOWE</span><ul><li><b>Draft</b><span>Tryb turniejowy, 5 banów na drużynę</span></li><li><b>Check-in</b><span>Najpóźniej 30 minut przed meczem</span></li><li><b>Wyniki</b><span>Screenshot na kanale #wyniki</span></li><li><b>Walkower</b><span>Po 15 minutach nieobecności</span></li><li><b>Obecność</b><span>Minimum 5 zgłoszonych zawodników</span></li></ul><a href="regulamin.html" class="text-link">Pełny regulamin →</a></aside></div>
+      <div class="competition-grid"><div class="table-card"><div class="card-title"><h3>Tabela · Grupa A</h3><span>Dane pokazowe</span></div><table><thead><tr><th>#</th><th>Drużyna</th><th>M</th><th>W</th><th>P</th><th>PKT</th></tr></thead><tbody><tr><td>1</td><td>Nova Vulpes</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>2</td><td>Vistula Five</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>3</td><td>Night Ravens</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>4</td><td>Wawel Guard</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div><div class="bracket-card"><div class="card-title"><h3>Bracket playoffów</h3><span>Po fazie grupowej</span></div><div class="bracket-empty"><div class="bracket-lines"></div><b>Drabinka czeka na rozstawienie</b><p>Pary zostaną opublikowane 19 sierpnia.</p></div></div></div>
+    </div></section>
+
+    <section class="section wrap" id="harmonogram"><div class="section-head"><div><span class="kicker">03 / HARMONOGRAM</span><h2>Najważniejsze terminy</h2></div><p>Wszystkie godziny podano w czasie polskim (CEST). Zmiany publikujemy w aktualnościach i na Discordzie.</p></div>
+      <div class="timeline"><article><time>08 SIE</time><span></span><div><small>23:59</small><h3>Zakończenie zapisów</h3></div></article><article class="next"><time>10 SIE</time><span></span><div><small>20:00 · NAJBLIŻSZE</small><h3>Losowanie grup</h3><p>Transmisja na żywo i publikacja składów grup.</p></div></article><article><time>12 SIE</time><span></span><div><small>18:00</small><h3>Publikacja bracketu</h3></div></article><article><time>16–17 SIE</time><span></span><div><small>18:00</small><h3>Etap grupowy</h3></div></article><article><time>22 SIE</time><span></span><div><small>17:00</small><h3>Ćwierćfinały</h3></div></article><article><time>23 SIE</time><span></span><div><small>17:00</small><h3>Półfinały</h3></div></article><article><time>30 SIE</time><span></span><div><small>18:00</small><h3>Finał i nagrody</h3></div></article></div>
+    </section>
+
+    <section class="section prizes-band" id="nagrody"><div class="wrap"><div class="section-head"><div><span class="kicker">04 / PULA NAGRÓD ◇</span><h2>Jest o co grać</h2></div><p class="prize-total">Łączna pula <b>5 000 PLN</b></p></div><div class="prizes"><article class="second"><span>2</span><small>DRUGIE MIEJSCE</small><h3>1 250 PLN</h3><p>+ pakiet od partnerów</p></article><article class="first"><div class="crown">◆</div><span>1</span><small>ZWYCIĘZCY OUD</small><h3>3 000 PLN</h3><p>Puchar + pakiet od partnerów</p></article><article class="third"><span>3</span><small>TRZECIE MIEJSCE</small><h3>750 PLN</h3><p>+ pakiet od partnerów</p></article></div><div class="mvp"><i class="team-logo gold">M</i><div><span class="kicker">MVP TURNIEJU</span><h3>Wyróżnienie dla najlepszego zawodnika</h3></div><p>Wyboru dokonają komentatorzy po finale. Nagroda: sprzęt gamingowy ◇</p></div></div></section>
+
+    <section class="section wrap" id="druzyny"><div class="section-head"><div><span class="kicker">05 / UCZESTNICY</span><h2>Zgłoszone drużyny</h2></div><div class="slots"><b id="accepted-count">5</b><span>/ 16 miejsc zajętych<br><strong id="free-count">11 wolnych</strong></span></div></div>
+      <div class="notice"><b>Dane pokazowe</b> Poniższe drużyny są fikcyjne. Zgłoszenia wysłane w tej przeglądarce zostaną oznaczone jako nowe.</div>
+      <div class="toolbar"><label class="search"><span>⌕</span><input id="team-search" type="search" placeholder="Szukaj drużyny lub skrótu..." aria-label="Szukaj drużyny"></label><label><span class="sr-only">Filtr statusu</span><select id="status-filter"><option value="all">Wszystkie statusy</option><option value="accepted">Zaakceptowana</option><option value="pending">Oczekuje na weryfikację</option><option value="reserve">Lista rezerwowa</option><option value="rejected">Odrzucona</option></select></label></div>
+      <div id="teams-loading" class="state">Wczytywanie drużyn…</div><div id="teams-grid" class="teams-grid" hidden></div><div id="teams-empty" class="state" hidden><b>Brak pasujących drużyn</b><p>Zmień wyszukiwaną frazę lub wybrany status.</p></div>
+    </section>
+
+    <section class="section form-band" id="zgloszenie"><div class="wrap form-layout"><div class="form-intro"><span class="kicker">06 / ZGŁOSZENIE</span><h2>Dołączcie do rozgrywek</h2><p>Kapitan wypełnia formularz w imieniu całej drużyny. Odpowiemy w ciągu 48 godzin.</p><ul><li><i>✓</i> 5 graczy podstawowych</li><li><i>✓</i> Rezerwowy jest opcjonalny</li><li><i>✓</i> Dane kontaktowe nie są publiczne</li></ul><div class="security"><b>Ochrona danych</b><p>Dane wykorzystujemy wyłącznie do organizacji turnieju. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</p></div></div>
+      <form id="registration-form" class="registration-form" novalidate><div class="form-progress"><span class="active">1. Drużyna</span><span>2. Skład</span><span>3. Zgody</span></div><h3>Dane drużyny</h3><div class="fields two"><label>Nazwa drużyny *<input name="teamName" required minlength="3" maxlength="40" placeholder="np. Północne Wilki"><small class="error"></small></label><label>Skrót *<input name="tag" required minlength="2" maxlength="5" pattern="[A-Za-z0-9]+" placeholder="np. PW"><small class="error"></small></label><label class="wide">Link do logo <input name="logo" type="url" placeholder="https://... (opcjonalnie)"><small class="error"></small></label></div><h3>Kapitan</h3><div class="fields two"><label>Imię i nazwisko *<input name="captainName" required minlength="3" autocomplete="name"><small class="error"></small></label><label>Nick w grze *<input name="captainNick" required minlength="2"><small class="error"></small></label><label>Adres e-mail *<input name="email" type="email" required autocomplete="email"><small class="error"></small></label><label>Telefon lub Discord *<input name="contact" required minlength="4" placeholder="np. nick#0000"><small class="error"></small></label></div><h3>Skład podstawowy</h3><div class="players" id="players-fields"></div><label class="reserve-toggle"><input type="checkbox" id="has-reserve"> Dodaj zawodnika rezerwowego</label><div id="reserve-field" class="player-row" hidden><span>REZERWA</span><label>Nick<input name="reserveNick"></label><label>Preferowana rola<input name="reserveRole"></label></div><label class="full-label">Dodatkowe informacje<textarea name="notes" maxlength="500" rows="4" placeholder="Dostępność, uwagi organizacyjne…"></textarea></label><div class="honeypot" aria-hidden="true"><label>Strona WWW<input name="website" tabindex="-1" autocomplete="off"></label></div><label class="check"><input type="checkbox" name="rules" required><span>Zapoznałem/am się z <a href="regulamin.html" target="_blank">regulaminem turnieju</a>. *</span></label><label class="check"><input type="checkbox" name="privacy" required><span>Wyrażam zgodę na przetwarzanie danych w celu organizacji turnieju. *</span></label><div id="form-summary" class="form-summary" role="alert" hidden></div><button class="btn submit" type="submit">Wyślij zgłoszenie <span>→</span></button><p class="form-foot">Wysłanie formularza nie oznacza automatycznej akceptacji.</p></form></div></section>
+
+    <section class="section wrap" id="aktualnosci"><div class="section-head"><div><span class="kicker">07 / CENTRUM TURNIEJU</span><h2>Aktualności i mecze</h2></div><a class="btn btn-ghost" id="stream" href="#" aria-disabled="true">● Transmisja offline</a></div><div class="news-layout"><div><h3 class="subhead">Najnowsze informacje</h3><article class="featured-news"><span>ORGANIZACYJNE · 28 LIPCA</span><h3>Zapisy do pierwszej edycji OUD są otwarte</h3><p>Kapitanowie mogą zgłaszać składy do 8 sierpnia. Przed wysłaniem formularza sprawdźcie dostępność całej drużyny.</p><a href="#zgloszenie" class="text-link">Przejdź do zapisów →</a></article><div class="news-list"><article><time>26.07</time><div><span>DRUŻYNY</span><h3>Pierwsze składy po weryfikacji</h3></div></article><article><time>24.07</time><div><span>TRANSMISJA</span><h3>Finał OUD z polskim komentarzem</h3></div></article></div></div><div><h3 class="subhead">Mecze</h3><div class="tabs" role="tablist"><button class="active" data-tab="upcoming">Nadchodzące</button><button data-tab="results">Wyniki</button></div><div id="match-list" class="match-list"></div></div></div></section>
+
+    <section class="section dark-band" id="faq"><div class="wrap faq-layout"><div><span class="kicker">08 / REGULAMIN I FAQ</span><h2>Najczęstsze pytania</h2><p>Nie znalazłeś odpowiedzi? Napisz do administracji na Discordzie.</p><a class="btn btn-ghost" href="regulamin.html">Przeczytaj regulamin</a></div><div class="accordion" id="accordion"></div></div></section>
+
+    <section class="section wrap" id="partnerzy"><div class="section-head"><div><span class="kicker">09 / PARTNERZY</span><h2>Budujmy OUD razem</h2></div></div><div class="partners-empty"><div class="partner-marks"><span>PARTNER</span><span>SPONSOR</span><span>PATRON</span></div><h3>Miejsce dla partnerów turnieju</h3><p>Chcesz wesprzeć rozgrywki, ufundować nagrody lub objąć wydarzenie patronatem?</p><a class="btn btn-ghost" href="#kontakt">Porozmawiajmy o współpracy</a></div></section>
+
+    <section class="section contact-band" id="kontakt"><div class="wrap contact-layout"><div><span class="kicker">10 / KONTAKT ◇</span><h2>Jesteśmy do dyspozycji</h2><p>Dane poniżej są placeholderami do podmiany przed publikacją.</p><dl><div><dt>E-mail</dt><dd>kontakt@oud-turniej.example</dd></div><div><dt>Discord</dt><dd>discord.gg/oud-placeholder</dd></div><div><dt>Dostępność</dt><dd>Pon–pt, 18:00–21:00</dd></div><div><dt>Social media</dt><dd>@oudturniej</dd></div></dl></div><form id="contact-form" class="contact-form" novalidate><h3>Napisz do organizatorów</h3><label>Imię lub nick *<input name="name" required></label><label>E-mail *<input name="email" type="email" required></label><label>Wiadomość *<textarea name="message" rows="5" minlength="10" required></textarea></label><label class="check"><input type="checkbox" name="privacy" required><span>Akceptuję <a href="polityka-prywatnosci.html">politykę prywatności</a>. *</span></label><button class="btn" type="submit">Wyślij wiadomość →</button></form></div></section>
+  </main>
+
+  <footer><div class="wrap footer-grid"><div><a class="brand" href="#top"><span>O</span>UD <small>LEAGUE</small></a><p>Amatorski turniej League of Legends tworzony z myślą o uczciwej rywalizacji.</p></div><div><b>Turniej</b><a href="#format">Format</a><a href="#harmonogram">Harmonogram</a><a href="#druzyny">Drużyny</a><a href="#nagrody">Nagrody</a></div><div><b>Informacje</b><a href="regulamin.html">Regulamin</a><a href="polityka-prywatnosci.html">Prywatność i RODO</a><a href="#faq">FAQ</a><a href="#kontakt">Kontakt</a></div><div><b>Kontakt ◇</b><span>kontakt@oud-turniej.example</span><span>Discord · Instagram · Twitch</span></div></div><div class="wrap legal"><span>© 2026 OUD. Wszelkie prawa zastrzeżone.</span><p>OUD nie jest wspierany, sponsorowany ani powiązany z Riot Games. League of Legends i Riot Games są znakami towarowymi Riot Games, Inc.</p></div></footer>
+  <button id="back-top" aria-label="Wróć na górę">↑</button><div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
